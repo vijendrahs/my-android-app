@@ -65,6 +65,8 @@ fun NavGraph(
                 onAuthenticated = {
                     isAuthenticated = true
                     onLockScreenDismissed()
+                    // Simplify: Always attempt to pop first. 
+                    // If at the root, navigate to Home and clear Lock.
                     if (!navController.popBackStack()) {
                         navController.navigate(Screen.Home.route) {
                             popUpTo(Screen.Lock.route) { inclusive = true }
