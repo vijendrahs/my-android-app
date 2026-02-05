@@ -36,6 +36,9 @@ class DocumentViewModel @Inject constructor(
     
     fun loadDocument(id: Long) {
         viewModelScope.launch {
+            // Clear first to prevent stale data
+            _selectedDocument.value = null
+            kotlinx.coroutines.delay(50)
             _selectedDocument.value = repository.getDocumentById(id)
         }
     }

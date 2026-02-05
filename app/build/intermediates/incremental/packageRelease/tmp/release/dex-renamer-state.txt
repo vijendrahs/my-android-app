@@ -1,4 +1,4 @@
-#Wed Feb 04 19:40:12 IST 2026
+#Thu Feb 05 12:39:05 IST 2026
 base.0=/Users/vijendrasetty/Android/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
 path.0=classes.dex
 renamed.0=classes.dex

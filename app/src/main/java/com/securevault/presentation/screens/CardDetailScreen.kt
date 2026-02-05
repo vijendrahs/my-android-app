@@ -40,32 +40,26 @@ fun CardDetailScreen(
     var showDeleteDialog by remember { mutableStateOf(false) }
     val snackbarHostState = remember { SnackbarHostState() }
     val coroutineScope = rememberCoroutineScope()
-    var hasNavigated by remember { mutableStateOf(false) }
     var isLoading by remember { mutableStateOf(true) }
+    
+    // Track if we're toggling favorite to prevent unwanted UI flickers
+    var isTogglingFavorite by remember { mutableStateOf(false) }
     
     LaunchedEffect(cardId) {
         if (cardId > 0) {
             isLoading = true
             viewModel.loadCard(cardId)
-            // Wait for load to complete
+            // Small delay to ensure smooth transition
             kotlinx.coroutines.delay(100)
             isLoading = false
+        } else {
+            onNavigateBack()
         }
     }
     
-    // Validate after loading completes
-    LaunchedEffect(cardId, card, isLoading) {
-        if (!hasNavigated && !isLoading) {
-            if (cardId <= 0) {
-                hasNavigated = true
-                onNavigateBack()
-            } else if (cardId > 0 && card == null) {
-                kotlinx.coroutines.delay(400)
-                if (card == null && !hasNavigated) {
-                    hasNavigated = true
-                    onNavigateBack()
-                }
-            }
+    DisposableEffect(Unit) {
+        onDispose {
+            viewModel.clearSelectedCard()
         }
     }
     
@@ -77,9 +71,18 @@ fun CardDetailScreen(
             confirmButton = {
                 TextButton(
                     onClick = {
-                        card?.let { viewModel.deleteCard(it) }
+                        card?.let { 
+                            viewModel.deleteCard(it)
+                            // Clear the card state before navigating back to prevent stale data
+                            viewModel.clearSelectedCard()
+                        }
                         showDeleteDialog = false
-                        onNavigateBack()
+                        // Use coroutine scope to ensure deletion completes before navigation
+                        coroutineScope.launch {
+                            // Small delay to ensure deletion completes
+                            kotlinx.coroutines.delay(150)
+                            onNavigateBack()
+                        }
                     }
                 ) {
                     Text("Delete")
@@ -105,9 +108,16 @@ fun CardDetailScreen(
                 },
                 actions = {
                     card?.let { c ->
-                        IconButton(onClick = { 
-                            viewModel.toggleFavorite(c.id)
-                        }) {
+                        IconButton(
+                            enabled = !isTogglingFavorite,
+                            onClick = { 
+                                coroutineScope.launch {
+                                    isTogglingFavorite = true
+                                    viewModel.toggleFavorite(c.id)
+                                    isTogglingFavorite = false
+                                }
+                            }
+                        ) {
                             Icon(
                                 imageVector = if (c.isFavorite) Icons.Default.Star else Icons.Default.StarBorder,
                                 contentDescription = "Favorite",

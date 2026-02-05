@@ -45,91 +45,57 @@ fun NavGraph(
 ) {
     val navController = rememberNavController()
     var isAuthenticated by remember { mutableStateOf(false) }
-    var lockScreenPending by remember { mutableStateOf(false) }
     
-    // Track when lock screen should show but delay navigation
+    // Global Lock Handler: Trigger lock from ANY screen
     LaunchedEffect(shouldShowLockScreen) {
         if (shouldShowLockScreen && isAuthenticated) {
-            lockScreenPending = true
+            isAuthenticated = false
+            navController.navigate(Screen.Lock.route) {
+                launchSingleTop = true
+            }
         }
     }
     
-    val startDestination = Screen.Lock.route
-    
     NavHost(
         navController = navController,
-        startDestination = startDestination
+        startDestination = Screen.Lock.route
     ) {
         composable(Screen.Lock.route) {
             LockScreen(
                 onAuthenticated = {
                     isAuthenticated = true
-                    lockScreenPending = false
                     onLockScreenDismissed()
-                    navController.navigate(Screen.Home.route) {
-                        popUpTo(Screen.Lock.route) { inclusive = true }
+                    if (!navController.popBackStack()) {
+                        navController.navigate(Screen.Home.route) {
+                            popUpTo(Screen.Lock.route) { inclusive = true }
+                        }
                     }
                 }
             )
         }
         
         composable(Screen.Home.route) {
-            // Check if lock screen should show before entering Home
-            LaunchedEffect(lockScreenPending) {
-                if (lockScreenPending) {
-                    isAuthenticated = false
-                    lockScreenPending = false
-                    navController.navigate(Screen.Lock.route) {
-                        popUpTo(Screen.Home.route) { inclusive = false }
-                    }
-                }
-            }
-            
             HomeScreen(
-                onNavigateToAddCard = {
-                    navController.navigate(Screen.AddCard.route)
-                },
-                onNavigateToCardDetail = { cardId ->
-                    navController.navigate(Screen.CardDetail.createRoute(cardId))
-                },
-                onNavigateToScanner = {
-                    navController.navigate(Screen.CardScanner.route)
-                },
-                onNavigateToSettings = {
-                    navController.navigate(Screen.Settings.route)
-                },
-                onNavigateToDocuments = {
-                    navController.navigate(Screen.Documents.route)
-                },
-                onNavigateToCredentials = {
-                    navController.navigate(Screen.Credentials.route)
-                }
+                onNavigateToAddCard = { navController.navigate(Screen.AddCard.route) },
+                onNavigateToCardDetail = { cardId -> navController.navigate(Screen.CardDetail.createRoute(cardId)) },
+                onNavigateToScanner = { navController.navigate(Screen.CardScanner.route) },
+                onNavigateToSettings = { navController.navigate(Screen.Settings.route) },
+                onNavigateToDocuments = { navController.navigate(Screen.Documents.route) },
+                onNavigateToCredentials = { navController.navigate(Screen.Credentials.route) }
             )
         }
         
         composable(Screen.Documents.route) {
             DocumentsScreen(
-                onNavigateBack = {
-                    navController.popBackStack(Screen.Home.route, inclusive = false)
-                },
-                onNavigateToAddDocument = {
-                    navController.navigate(Screen.AddDocument.route)
-                },
-                onNavigateToDocumentDetail = { documentId ->
-                    navController.navigate(Screen.DocumentDetail.createRoute(documentId))
-                }
+                onNavigateBack = { navController.popBackStack() },
+                onNavigateToAddDocument = { navController.navigate(Screen.AddDocument.route) },
+                onNavigateToDocumentDetail = { documentId -> navController.navigate(Screen.DocumentDetail.createRoute(documentId)) }
             )
         }
         
         composable(Screen.AddDocument.route) {
             AddDocumentScreen(
-                onNavigateBack = {
-                    if (!navController.popBackStack()) {
-                        navController.navigate(Screen.Documents.route) {
-                            popUpTo(Screen.Home.route) { inclusive = false }
-                        }
-                    }
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
@@ -140,72 +106,39 @@ fun NavGraph(
             val documentId = backStackEntry.arguments?.getLong("documentId") ?: 0L
             AddDocumentScreen(
                 documentId = documentId,
-                onNavigateBack = {
-                    if (!navController.popBackStack()) {
-                        navController.navigate(Screen.Documents.route) {
-                            popUpTo(Screen.Home.route) { inclusive = false }
-                        }
-                    }
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
         composable(Screen.Settings.route) {
             SettingsScreen(
-                onNavigateBack = {
-                    navController.popBackStack(Screen.Home.route, inclusive = false)
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
-        composable(
-            route = Screen.CardScanner.route
-        ) {
+        composable(route = Screen.CardScanner.route) {
             CardScannerScreen(
                 onScanComplete = { cardNumber, expiryMonth, expiryYear, holderName ->
-                    // Log the scanned data
-                    com.securevault.util.Logger.d("NavGraph", "Scanned: $cardNumber, $expiryMonth/$expiryYear, $holderName")
-                    
-                    // Navigate to AddCard with scanned data
                     navController.navigate(
                         "${Screen.AddCard.route}?cardNumber=$cardNumber" +
                         "&expiryMonth=${expiryMonth ?: ""}" +
                         "&expiryYear=${expiryYear ?: ""}" +
                         "&holderName=${holderName ?: ""}"
                     ) {
-                        // Remove scanner from back stack
                         popUpTo(Screen.CardScanner.route) { inclusive = true }
                     }
                 },
-                onNavigateBack = {
-                    if (!navController.popBackStack()) {
-                        navController.navigate(Screen.Home.route) {
-                            popUpTo(Screen.Home.route) { inclusive = false }
-                        }
-                    }
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
         composable(
             route = Screen.AddCard.route + "?cardNumber={cardNumber}&expiryMonth={expiryMonth}&expiryYear={expiryYear}&holderName={holderName}",
             arguments = listOf(
-                navArgument("cardNumber") { 
-                    type = NavType.StringType
-                    defaultValue = ""
-                },
-                navArgument("expiryMonth") { 
-                    type = NavType.StringType
-                    defaultValue = ""
-                },
-                navArgument("expiryYear") { 
-                    type = NavType.StringType
-                    defaultValue = ""
-                },
-                navArgument("holderName") { 
-                    type = NavType.StringType
-                    defaultValue = ""
-                }
+                navArgument("cardNumber") { type = NavType.StringType; defaultValue = "" },
+                navArgument("expiryMonth") { type = NavType.StringType; defaultValue = "" },
+                navArgument("expiryYear") { type = NavType.StringType; defaultValue = "" },
+                navArgument("holderName") { type = NavType.StringType; defaultValue = "" }
             )
         ) { backStackEntry ->
             val cardNumber = backStackEntry.arguments?.getString("cardNumber")?.takeIf { it.isNotEmpty() }
@@ -218,13 +151,7 @@ fun NavGraph(
                 scannedExpiryMonth = expiryMonth,
                 scannedExpiryYear = expiryYear,
                 scannedHolderName = holderName,
-                onNavigateBack = {
-                    if (!navController.popBackStack()) {
-                        navController.navigate(Screen.Home.route) {
-                            popUpTo(Screen.Home.route) { inclusive = false }
-                        }
-                    }
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
@@ -235,35 +162,21 @@ fun NavGraph(
             val cardId = backStackEntry.arguments?.getLong("cardId") ?: 0L
             CardDetailScreen(
                 cardId = cardId,
-                onNavigateBack = {
-                    navController.popBackStack(Screen.Home.route, inclusive = false)
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
         composable(Screen.Credentials.route) {
             CredentialsScreen(
-                onNavigateToAddCredential = {
-                    navController.navigate(Screen.AddCredential.route)
-                },
-                onNavigateToCredentialDetail = { credentialId ->
-                    navController.navigate(Screen.CredentialDetail.createRoute(credentialId))
-                },
-                onNavigateBack = {
-                    navController.popBackStack(Screen.Home.route, inclusive = false)
-                }
+                onNavigateToAddCredential = { navController.navigate(Screen.AddCredential.route) },
+                onNavigateToCredentialDetail = { credentialId -> navController.navigate(Screen.CredentialDetail.createRoute(credentialId)) },
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
         composable(Screen.AddCredential.route) {
             AddCredentialScreen(
-                onNavigateBack = {
-                    if (!navController.popBackStack()) {
-                        navController.navigate(Screen.Credentials.route) {
-                            popUpTo(Screen.Home.route) { inclusive = false }
-                        }
-                    }
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
         
@@ -274,13 +187,7 @@ fun NavGraph(
             val credentialId = backStackEntry.arguments?.getLong("credentialId") ?: 0L
             AddCredentialScreen(
                 credentialId = credentialId,
-                onNavigateBack = {
-                    if (!navController.popBackStack()) {
-                        navController.navigate(Screen.Credentials.route) {
-                            popUpTo(Screen.Home.route) { inclusive = false }
-                        }
-                    }
-                }
+                onNavigateBack = { navController.popBackStack() }
             )
         }
     }

@@ -78,11 +78,42 @@ class CredentialRepository @Inject constructor(
     }
     
     suspend fun updateCredential(credential: Credential) {
-        val encryptedEntity = credential.copy(
-            username = cryptoManager.encrypt(credential.username),
-            password = cryptoManager.encrypt(credential.password)
-        ).toEntity()
-        credentialDao.updateCredential(encryptedEntity)
+        // Fetch the original credential to compare and avoid double encryption
+        val originalEntity = credentialDao.getCredentialById(credential.id)
+        
+        if (originalEntity != null) {
+            val originalDecrypted = originalEntity.copy(
+                username = cryptoManager.decrypt(originalEntity.username),
+                password = cryptoManager.decrypt(originalEntity.password)
+            ).toDomain()
+            
+            // Only encrypt fields that changed, otherwise use original encrypted values
+            val usernameToStore = if (credential.username == originalDecrypted.username) {
+                originalEntity.username  // Use original encrypted value
+            } else {
+                cryptoManager.encrypt(credential.username)  // Encrypt new value
+            }
+            
+            val passwordToStore = if (credential.password == originalDecrypted.password) {
+                originalEntity.password  // Use original encrypted value
+            } else {
+                cryptoManager.encrypt(credential.password)  // Encrypt new value
+            }
+            
+            val updatedEntity = credential.copy(
+                username = usernameToStore,
+                password = passwordToStore
+            ).toEntity()
+            
+            credentialDao.updateCredential(updatedEntity)
+        } else {
+            // New credential or not found, encrypt normally
+            val encryptedEntity = credential.copy(
+                username = cryptoManager.encrypt(credential.username),
+                password = cryptoManager.encrypt(credential.password)
+            ).toEntity()
+            credentialDao.updateCredential(encryptedEntity)
+        }
     }
     
     suspend fun deleteCredential(credential: Credential) {

@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-46:12
-INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-46:12
-INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-46:12
-INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-46:12
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:2:1-47:12
 MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] /Users/vijendrasetty/.gradle/caches/transforms-3/b7106b7c35043c253e66a861fd573d99/transformed/jetified-hilt-navigation-compose-1.1.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.hilt:hilt-navigation:1.1.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8f8f073ea9f0aefa1c6610c81b1f2afb/transformed/jetified-hilt-navigation-1.1.0/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.dagger:hilt-android:2.50] /Users/vijendrasetty/.gradle/caches/transforms-3/a14a1abeb48bfcb2e75926d1886a46fb/transformed/jetified-hilt-android-2.50/AndroidManifest.xml:16:1-19:12
@@ -36,6 +36,16 @@ MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/vijendrasetty/.gradle/
 MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/vijendrasetty/.gradle/caches/transforms-3/4762353b5629949c35f4de6e24aa31b7/transformed/jetified-material3-release/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.activity:activity-compose:1.8.2] /Users/vijendrasetty/.gradle/caches/transforms-3/32cb2f22ae1991025d95f8ec4eb71069/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.loader:loader:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6897c9597a29881e24b7f28aa1dbb6a2/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bc75ffde9cb5c5efc2933159a22b213/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0158975caecd15fb3b5656774fcbafe1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/5a3af6de22a42c7b18596d93335ce962/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/b3a731c706ca7201de15e98a34793ca9/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/05bfd62754311f704b4ec2210fbc24d2/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8fce45490e40a692be968615fc589784/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/e2cca8fae3a791766f7f87693b0342bc/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/1d64d62a42a4fd1edb855ceff9441c6f/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/3ef3515e7619caf4111dcf5e95b169cf/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/567e5e25333e91c7182ccb36ad1528f3/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/679dedcb61feb79aab116a1509e7d254/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/7a7a70eb3ecb39b057098abacc7c9b48/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/9aece164c7f335b6b70099dccd77f1f9/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
@@ -51,16 +61,6 @@ MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /Users/vijendrasetty
 MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/043f05919170d0f94bb71546c8d8f3f7/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0e691d5a6e64cff75b6026e6ce4112e9/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bd5934f8a932b0a9bbce413f42b87f2/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bc75ffde9cb5c5efc2933159a22b213/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0158975caecd15fb3b5656774fcbafe1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/5a3af6de22a42c7b18596d93335ce962/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/b3a731c706ca7201de15e98a34793ca9/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/05bfd62754311f704b4ec2210fbc24d2/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8fce45490e40a692be968615fc589784/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/e2cca8fae3a791766f7f87693b0342bc/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/1d64d62a42a4fd1edb855ceff9441c6f/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/3ef3515e7619caf4111dcf5e95b169cf/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/567e5e25333e91c7182ccb36ad1528f3/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/a51b010ae232e9f941ec54ed13b35ed7/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/5c27051be21d871cd9e44bb69c8106fb/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.autofill:autofill:1.1.0] /Users/vijendrasetty/.gradle/caches/transforms-3/4b9b46e5344ea0ec8cbbf1e6102726c4/transformed/jetified-autofill-1.1.0/AndroidManifest.xml:17:1-24:12
@@ -85,9 +85,11 @@ MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /Users/vijendrasett
 MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8e27fff6f389211b73a1a0bbee419afd/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /Users/vijendrasetty/.gradle/caches/transforms-3/8afebd85be12e5ac589551208e418ed5/transformed/jetified-security-crypto-1.1.0-alpha06/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/ba2b65c22f399de0cf7c1838a7cda62c/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vijendrasetty/.gradle/caches/transforms-3/309b4e863bd905939688bbd1d80df5a8/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/468acb346ea63872ade68f74f55f9fe7/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/245e9b7db64f6c65ab8b669b519fa245/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/7a915867abf5e8c2abbd7ee31b42265c/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vijendrasetty/.gradle/caches/transforms-3/6ef7df075bfbe2515362b2c20836633c/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:15:1-38:12
 MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/vijendrasetty/.gradle/caches/transforms-3/37ad31f49dec18ca346fb2be642502a9/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:15:1-41:12
@@ -95,8 +97,6 @@ MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/vijend
 MERGED from [com.google.firebase:firebase-components:16.1.0] /Users/vijendrasetty/.gradle/caches/transforms-3/48d6bf11fb0cb49a0ade4bdf75281420/transformed/jetified-firebase-components-16.1.0/AndroidManifest.xml:15:1-23:12
 MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/vijendrasetty/.gradle/caches/transforms-3/b2426be6f48dd69488b823c2d53283c3/transformed/jetified-firebase-encoders-json-17.1.0/AndroidManifest.xml:15:1-23:12
 MERGED from [androidx.exifinterface:exifinterface:1.3.2] /Users/vijendrasetty/.gradle/caches/transforms-3/29c5d2b06283ceaa437fa7d9e2920355/transformed/exifinterface-1.3.2/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
-MERGED from [androidx.tracing:tracing:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/245e9b7db64f6c65ab8b669b519fa245/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
 MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/vijendrasetty/.gradle/caches/transforms-3/d0af86b7256730b98d2b732a0ceb3b6c/transformed/jetified-dagger-lint-aar-2.50/AndroidManifest.xml:16:1-19:12
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/vijendrasetty/.gradle/caches/transforms-3/07f5ea49aa353e0e2efe0b7f8a930e45/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
 	package
@@ -138,8 +138,8 @@ ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:10:5-95
 	android:name
 		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:10:19-67
 application
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:12:5-44:19
-INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:12:5-44:19
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:12:5-45:19
+INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:12:5-45:19
 MERGED from [androidx.camera:camera-core:1.3.1] /Users/vijendrasetty/.gradle/caches/transforms-3/063dc7b8477c1c87d30b9208f9438417/transformed/jetified-camera-core-1.3.1/AndroidManifest.xml:23:5-34:19
 MERGED from [androidx.camera:camera-core:1.3.1] /Users/vijendrasetty/.gradle/caches/transforms-3/063dc7b8477c1c87d30b9208f9438417/transformed/jetified-camera-core-1.3.1/AndroidManifest.xml:23:5-34:19
 MERGED from [androidx.camera:camera-camera2:1.3.1] /Users/vijendrasetty/.gradle/caches/transforms-3/43349c6743b344d21011c08b4c5d60bc/transformed/jetified-camera-camera2-1.3.1/AndroidManifest.xml:23:5-34:19
@@ -168,12 +168,12 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vije
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/ba2b65c22f399de0cf7c1838a7cda62c/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vijendrasetty/.gradle/caches/transforms-3/6ef7df075bfbe2515362b2c20836633c/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
 MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vijendrasetty/.gradle/caches/transforms-3/6ef7df075bfbe2515362b2c20836633c/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
 MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/vijendrasetty/.gradle/caches/transforms-3/37ad31f49dec18ca346fb2be642502a9/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
 MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/vijendrasetty/.gradle/caches/transforms-3/37ad31f49dec18ca346fb2be642502a9/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/vijendrasetty/.gradle/caches/transforms-3/07f5ea49aa353e0e2efe0b7f8a930e45/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/vijendrasetty/.gradle/caches/transforms-3/07f5ea49aa353e0e2efe0b7f8a930e45/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
 	android:extractNativeLibs
@@ -189,55 +189,57 @@ MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/vijendrasetty/.gr
 	android:roundIcon
 		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:19:9-54
 	tools:targetApi
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:22:9-29
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:23:9-29
 	android:icon
 		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:17:9-43
 	android:allowBackup
 		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:14:9-36
 	android:theme
 		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:21:9-49
+	android:enableOnBackInvokedCallback
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:22:9-51
 	android:dataExtractionRules
 		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:15:9-65
 	android:name
 		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:13:9-39
 activity#com.securevault.MainActivity
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:23:9-31:20
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:24:9-32:20
 	android:exported
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:25:13-36
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:26:13-36
 	android:theme
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:26:13-53
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:27:13-53
 	android:name
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:24:13-41
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:25:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:27:13-30:29
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:28:13-31:29
 action#android.intent.action.MAIN
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:28:17-69
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:29:17-69
 	android:name
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:28:25-66
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:29:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:29:17-77
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:30:17-77
 	android:name
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:29:27-74
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:30:27-74
 service#com.securevault.autofill.VaultAutofillService
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:33:9-43:19
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:34:9-44:19
 	android:exported
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:35:13-36
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:36:13-36
 	android:permission
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:36:13-74
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:37:13-74
 	android:name
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:34:13-58
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:35:13-58
 intent-filter#action:name:android.service.autofill.AutofillService
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:37:13-39:29
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:38:13-40:29
 action#android.service.autofill.AutofillService
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:38:17-83
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:39:17-83
 	android:name
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:38:25-80
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:39:25-80
 meta-data#android.autofill
-ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:40:13-42:67
+ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:41:13-43:67
 	android:resource
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:42:17-64
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:43:17-64
 	android:name
-		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:41:17-48
+		ADDED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml:42:17-48
 uses-sdk
 INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/vijendrasetty/Android/app/src/main/AndroidManifest.xml
@@ -306,6 +308,26 @@ MERGED from [androidx.activity:activity-compose:1.8.2] /Users/vijendrasetty/.gra
 MERGED from [androidx.activity:activity-compose:1.8.2] /Users/vijendrasetty/.gradle/caches/transforms-3/32cb2f22ae1991025d95f8ec4eb71069/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:5:5-44
 MERGED from [androidx.loader:loader:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6897c9597a29881e24b7f28aa1dbb6a2/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.loader:loader:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6897c9597a29881e24b7f28aa1dbb6a2/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bc75ffde9cb5c5efc2933159a22b213/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bc75ffde9cb5c5efc2933159a22b213/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0158975caecd15fb3b5656774fcbafe1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0158975caecd15fb3b5656774fcbafe1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/5a3af6de22a42c7b18596d93335ce962/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/5a3af6de22a42c7b18596d93335ce962/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/b3a731c706ca7201de15e98a34793ca9/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/b3a731c706ca7201de15e98a34793ca9/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/05bfd62754311f704b4ec2210fbc24d2/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/05bfd62754311f704b4ec2210fbc24d2/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8fce45490e40a692be968615fc589784/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8fce45490e40a692be968615fc589784/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/e2cca8fae3a791766f7f87693b0342bc/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/e2cca8fae3a791766f7f87693b0342bc/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/1d64d62a42a4fd1edb855ceff9441c6f/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/1d64d62a42a4fd1edb855ceff9441c6f/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/3ef3515e7619caf4111dcf5e95b169cf/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/3ef3515e7619caf4111dcf5e95b169cf/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/567e5e25333e91c7182ccb36ad1528f3/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/567e5e25333e91c7182ccb36ad1528f3/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/679dedcb61feb79aab116a1509e7d254/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/679dedcb61feb79aab116a1509e7d254/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/7a7a70eb3ecb39b057098abacc7c9b48/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
@@ -336,26 +358,6 @@ MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vijendrasetty/.gradle/caches/t
 MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0e691d5a6e64cff75b6026e6ce4112e9/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bd5934f8a932b0a9bbce413f42b87f2/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bd5934f8a932b0a9bbce413f42b87f2/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bc75ffde9cb5c5efc2933159a22b213/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/6bc75ffde9cb5c5efc2933159a22b213/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0158975caecd15fb3b5656774fcbafe1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/0158975caecd15fb3b5656774fcbafe1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/5a3af6de22a42c7b18596d93335ce962/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/5a3af6de22a42c7b18596d93335ce962/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/b3a731c706ca7201de15e98a34793ca9/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/b3a731c706ca7201de15e98a34793ca9/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/05bfd62754311f704b4ec2210fbc24d2/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vijendrasetty/.gradle/caches/transforms-3/05bfd62754311f704b4ec2210fbc24d2/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8fce45490e40a692be968615fc589784/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/8fce45490e40a692be968615fc589784/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/e2cca8fae3a791766f7f87693b0342bc/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/e2cca8fae3a791766f7f87693b0342bc/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/1d64d62a42a4fd1edb855ceff9441c6f/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/1d64d62a42a4fd1edb855ceff9441c6f/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/3ef3515e7619caf4111dcf5e95b169cf/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/3ef3515e7619caf4111dcf5e95b169cf/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/567e5e25333e91c7182ccb36ad1528f3/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/567e5e25333e91c7182ccb36ad1528f3/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/a51b010ae232e9f941ec54ed13b35ed7/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/vijendrasetty/.gradle/caches/transforms-3/a51b010ae232e9f941ec54ed13b35ed7/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/vijendrasetty/.gradle/caches/transforms-3/5c27051be21d871cd9e44bb69c8106fb/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
@@ -404,12 +406,16 @@ MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /Users/vijendraset
 MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /Users/vijendrasetty/.gradle/caches/transforms-3/8afebd85be12e5ac589551208e418ed5/transformed/jetified-security-crypto-1.1.0-alpha06/AndroidManifest.xml:20:5-44
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/ba2b65c22f399de0cf7c1838a7cda62c/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/ba2b65c22f399de0cf7c1838a7cda62c/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vijendrasetty/.gradle/caches/transforms-3/309b4e863bd905939688bbd1d80df5a8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vijendrasetty/.gradle/caches/transforms-3/309b4e863bd905939688bbd1d80df5a8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/468acb346ea63872ade68f74f55f9fe7/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/468acb346ea63872ade68f74f55f9fe7/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vijendrasetty/.gradle/caches/transforms-3/fab764243a79f0ae09fe89059ef5c911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/245e9b7db64f6c65ab8b669b519fa245/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/245e9b7db64f6c65ab8b669b519fa245/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/7a915867abf5e8c2abbd7ee31b42265c/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/7a915867abf5e8c2abbd7ee31b42265c/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vijendrasetty/.gradle/caches/transforms-3/6ef7df075bfbe2515362b2c20836633c/transformed/jetified-transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
@@ -424,10 +430,6 @@ MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/vijendras
 MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/vijendrasetty/.gradle/caches/transforms-3/b2426be6f48dd69488b823c2d53283c3/transformed/jetified-firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
 MERGED from [androidx.exifinterface:exifinterface:1.3.2] /Users/vijendrasetty/.gradle/caches/transforms-3/29c5d2b06283ceaa437fa7d9e2920355/transformed/exifinterface-1.3.2/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.exifinterface:exifinterface:1.3.2] /Users/vijendrasetty/.gradle/caches/transforms-3/29c5d2b06283ceaa437fa7d9e2920355/transformed/exifinterface-1.3.2/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vijendrasetty/.gradle/caches/transforms-3/6de8fa69cb530a0f7e7fc070d42247db/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.tracing:tracing:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/245e9b7db64f6c65ab8b669b519fa245/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.tracing:tracing:1.0.0] /Users/vijendrasetty/.gradle/caches/transforms-3/245e9b7db64f6c65ab8b669b519fa245/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/vijendrasetty/.gradle/caches/transforms-3/d0af86b7256730b98d2b732a0ceb3b6c/transformed/jetified-dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
 MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/vijendrasetty/.gradle/caches/transforms-3/d0af86b7256730b98d2b732a0ceb3b6c/transformed/jetified-dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/vijendrasetty/.gradle/caches/transforms-3/07f5ea49aa353e0e2efe0b7f8a930e45/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:5:5-44

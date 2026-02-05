@@ -36,6 +36,9 @@ class CredentialViewModel @Inject constructor(
     
     fun loadCredential(id: Long) {
         viewModelScope.launch {
+            // Clear first to prevent stale data
+            _selectedCredential.value = null
+            kotlinx.coroutines.delay(50)
             _selectedCredential.value = repository.getCredentialById(id)
         }
     }

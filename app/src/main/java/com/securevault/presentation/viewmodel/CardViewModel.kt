@@ -44,6 +44,10 @@ class CardViewModel @Inject constructor(
         }
     }
     
+    fun clearSelectedCard() {
+        _selectedCard.value = null
+    }
+    
     fun addCard(card: CreditCard) {
         viewModelScope.launch {
             repository.insertCard(card)
@@ -73,8 +77,10 @@ class CardViewModel @Inject constructor(
     fun toggleFavorite(cardId: Long) {
         viewModelScope.launch {
             repository.toggleFavorite(cardId)
-            // Reload the selected card if it's the one being toggled
+            // If this is the currently selected card, reload it to reflect the change
             if (_selectedCard.value?.id == cardId) {
+                // Small delay to ensure database write completes
+                kotlinx.coroutines.delay(50)
                 _selectedCard.value = repository.getCardById(cardId)
             }
         }

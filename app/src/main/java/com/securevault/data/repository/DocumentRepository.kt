@@ -72,10 +72,33 @@ class DocumentRepository @Inject constructor(
     }
     
     suspend fun updateDocument(document: Document) {
-        val encryptedEntity = document.toEntity().copy(
-            documentNumber = document.documentNumber?.let { cryptoManager.encrypt(it) }
-        )
-        documentDao.updateDocument(encryptedEntity)
+        // Fetch the original document to compare and avoid double encryption
+        val originalEntity = documentDao.getDocumentById(document.id)
+        
+        if (originalEntity != null) {
+            val originalDecrypted = originalEntity.copy(
+                documentNumber = originalEntity.documentNumber?.let { cryptoManager.decrypt(it) }
+            ).toDomain()
+            
+            // Only encrypt if document number changed, otherwise use original encrypted value
+            val documentNumberToStore = if (document.documentNumber == originalDecrypted.documentNumber) {
+                originalEntity.documentNumber  // Use original encrypted value
+            } else {
+                document.documentNumber?.let { cryptoManager.encrypt(it) }  // Encrypt new value
+            }
+            
+            val updatedEntity = document.toEntity().copy(
+                documentNumber = documentNumberToStore
+            )
+            
+            documentDao.updateDocument(updatedEntity)
+        } else {
+            // New document or not found, encrypt normally
+            val encryptedEntity = document.toEntity().copy(
+                documentNumber = document.documentNumber?.let { cryptoManager.encrypt(it) }
+            )
+            documentDao.updateDocument(encryptedEntity)
+        }
     }
     
     suspend fun deleteDocument(document: Document) {

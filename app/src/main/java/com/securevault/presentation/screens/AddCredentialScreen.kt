@@ -40,6 +40,7 @@ fun AddCredentialScreen(
     var passwordVisible by remember { mutableStateOf(false) }
     var showCategoryMenu by remember { mutableStateOf(false) }
     var showError by remember { mutableStateOf(false) }
+    var isSaving by remember { mutableStateOf(false) }
     
     val isEditMode = credentialId != null
     
@@ -55,13 +56,21 @@ fun AddCredentialScreen(
     
     LaunchedEffect(selectedCredential) {
         selectedCredential?.let { credential ->
-            title = credential.title
-            username = credential.username
-            password = credential.password
-            website = credential.website ?: ""
-            category = credential.category
-            notes = credential.notes ?: ""
-            isFavorite = credential.isFavorite
+            if (!isSaving) {
+                title = credential.title
+                username = credential.username
+                password = credential.password
+                website = credential.website ?: ""
+                category = credential.category
+                notes = credential.notes ?: ""
+                isFavorite = credential.isFavorite
+            }
+        }
+    }
+    
+    DisposableEffect(Unit) {
+        onDispose {
+            viewModel.clearSelectedCredential()
         }
     }
     
@@ -323,10 +332,14 @@ fun AddCredentialScreen(
             // Save button
             Button(
                 onClick = {
+                    if (isSaving) return@Button
+                    
                     if (title.isBlank() || username.isBlank() || password.isBlank()) {
                         showError = true
                         return@Button
                     }
+                    
+                    isSaving = true
                     
                     val credential = Credential(
                         id = credentialId ?: 0,
@@ -354,7 +367,8 @@ fun AddCredentialScreen(
                 colors = ButtonDefaults.buttonColors(
                     containerColor = MaterialTheme.colorScheme.primary
                 ),
-                elevation = ButtonDefaults.buttonElevation(defaultElevation = 4.dp)
+                elevation = ButtonDefaults.buttonElevation(defaultElevation = 4.dp),
+                enabled = !isSaving
             ) {
                 Icon(Icons.Default.Save, null, modifier = Modifier.size(22.dp))
                 Spacer(modifier = Modifier.width(10.dp))
@@ -369,6 +383,8 @@ fun AddCredentialScreen(
             if (isEditMode && selectedCredential != null) {
                 OutlinedButton(
                     onClick = {
+                        if (isSaving) return@OutlinedButton
+                        isSaving = true
                         selectedCredential?.let { viewModel.deleteCredential(it) }
                         onNavigateBack()
                     },
@@ -382,7 +398,8 @@ fun AddCredentialScreen(
                     border = ButtonDefaults.outlinedButtonBorder.copy(
                         width = 2.dp,
                         brush = androidx.compose.ui.graphics.SolidColor(MaterialTheme.colorScheme.error)
-                    )
+                    ),
+                    enabled = !isSaving
                 ) {
                     Icon(Icons.Default.Delete, null, modifier = Modifier.size(22.dp))
                     Spacer(modifier = Modifier.width(10.dp))

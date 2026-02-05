@@ -45,7 +45,7 @@ fun String.toCardType(): CardType {
 }
 
 fun String.maskCardNumber(): String {
-    if (length < 4) return this
+    if (length < 4) return "****"
     return "•••• •••• •••• ${takeLast(4)}"
 }
 

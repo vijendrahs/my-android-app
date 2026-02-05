@@ -35,6 +35,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
+import kotlinx.coroutines.delay
 import com.securevault.domain.model.CardCategory
 import com.securevault.domain.model.CreditCard
 import com.securevault.domain.model.isExpired
@@ -215,12 +216,16 @@ fun HomeScreen(
                         matchesSearch && matchesFilter
                     }
                     
-                    itemsIndexed(filteredCards) { index, card ->
+                    items(
+                        items = filteredCards,
+                        key = { card -> card.id }
+                    ) { card ->
+                        val index = filteredCards.indexOf(card)
                         var isItemClickable by remember { mutableStateOf(false) }
                         
                         LaunchedEffect(Unit) {
                             // Delay clickability until animation completes
-                            kotlinx.coroutines.delay((index * 50 + 300).toLong())
+                            delay((index * 50 + 300).toLong())
                             isItemClickable = true
                         }
                         
@@ -232,8 +237,7 @@ fun HomeScreen(
                                 if (card.id > 0 && isItemClickable) {
                                     onNavigateToCardDetail(card.id)
                                 }
-                            },
-                            onFavoriteClick = { viewModel.toggleFavorite(card.id) }
+                            }
                         )
                     }
                 }
@@ -246,8 +250,7 @@ fun HomeScreen(
 fun AnimatedCardItem(
     card: CreditCard,
     index: Int,
-    onClick: () -> Unit,
-    onFavoriteClick: () -> Unit
+    onClick: () -> Unit
 ) {
     var isVisible by remember { mutableStateOf(false) }
     
@@ -274,7 +277,6 @@ fun AnimatedCardItem(
         GradientCardItem(
             card = card,
             onClick = onClick,
-            onFavoriteClick = onFavoriteClick,
             modifier = Modifier.scale(scale)
         )
     }
@@ -284,7 +286,6 @@ fun AnimatedCardItem(
 fun GradientCardItem(
     card: CreditCard,
     onClick: () -> Unit,
-    onFavoriteClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val gradientColors = remember(card.id) {
@@ -351,6 +352,23 @@ fun GradientCardItem(
                     }
                     
                     Row(verticalAlignment = Alignment.CenterVertically) {
+                        if (card.isFavorite) {
+                            Surface(
+                                shape = CircleShape,
+                                color = Color.White.copy(alpha = 0.2f),
+                                modifier = Modifier.size(32.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.Star,
+                                    contentDescription = "Favorite",
+                                    tint = Color(0xFFFFD700),
+                                    modifier = Modifier
+                                        .padding(6.dp)
+                                        .size(20.dp)
+                                )
+                            }
+                            Spacer(modifier = Modifier.width(8.dp))
+                        }
                         if (card.isExpired() || card.isExpiringSoon()) {
                             Surface(
                                 shape = CircleShape,
@@ -370,24 +388,6 @@ fun GradientCardItem(
                                 )
                             }
                             Spacer(modifier = Modifier.width(8.dp))
-                        }
-                        
-                        Surface(
-                            shape = CircleShape,
-                            color = Color.White.copy(alpha = 0.2f),
-                            modifier = Modifier.size(40.dp)
-                        ) {
-                            IconButton(
-                                onClick = onFavoriteClick,
-                                modifier = Modifier.size(40.dp)
-                            ) {
-                                Icon(
-                                    imageVector = if (card.isFavorite) Icons.Default.Star else Icons.Default.StarBorder,
-                                    contentDescription = "Favorite",
-                                    tint = if (card.isFavorite) Color(0xFFFFD700) else Color.White,
-                                    modifier = Modifier.size(20.dp)
-                                )
-                            }
                         }
                     }
                 }
@@ -451,8 +451,7 @@ fun GradientCardItem(
 @Composable
 fun CardItem(
     card: CreditCard,
-    onClick: () -> Unit,
-    onFavoriteClick: () -> Unit
+    onClick: () -> Unit
 ) {
     Card(
         modifier = Modifier
@@ -497,6 +496,15 @@ fun CardItem(
                 }
                 
                 Row {
+                    if (card.isFavorite) {
+                        Icon(
+                            imageVector = Icons.Default.Star,
+                            contentDescription = "Favorite",
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Spacer(modifier = Modifier.width(4.dp))
+                    }
                     if (card.isExpired()) {
                         Icon(
                             imageVector = Icons.Default.Warning,
@@ -510,13 +518,6 @@ fun CardItem(
                             contentDescription = "Expiring Soon",
                             tint = MaterialTheme.colorScheme.tertiary,
                             modifier = Modifier.size(20.dp)
-                        )
-                    }
-                    IconButton(onClick = onFavoriteClick) {
-                        Icon(
-                            imageVector = if (card.isFavorite) Icons.Default.Star else Icons.Default.StarBorder,
-                            contentDescription = "Favorite",
-                            tint = if (card.isFavorite) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
                 }

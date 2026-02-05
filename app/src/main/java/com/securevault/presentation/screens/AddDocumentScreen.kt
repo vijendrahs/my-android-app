@@ -431,6 +431,7 @@ fun AddDocumentScreen(
                         } else {
                             viewModel.addDocument(document)
                         }
+                        viewModel.clearSelectedDocument()
                         onNavigateBack()
                     } catch (e: Exception) {
                         com.securevault.util.Logger.e("AddDocumentScreen", "Failed to save document", e)
@@ -464,6 +465,7 @@ fun AddDocumentScreen(
                 OutlinedButton(
                     onClick = {
                         selectedDocument?.let { viewModel.deleteDocument(it) }
+                        viewModel.clearSelectedDocument()
                         onNavigateBack()
                     },
                     modifier = Modifier

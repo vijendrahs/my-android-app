@@ -96,7 +96,7 @@ fun SettingsScreen(
                     )
                     HorizontalDivider()
                     ListItem(
-                        headlineContent = { Text("Secure Vault") },
+                        headlineContent = { Text("Secure Vault - by Vijendra HS") },
                         supportingContent = { Text("Industry-standard encryption for your sensitive data") }
                     )
                 }
